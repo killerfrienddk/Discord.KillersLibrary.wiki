@@ -1,4 +1,3 @@
-## Embed Pages
 ![Embed Pages example](https://i.imgur.com/hUxpVg2.jpg)
 
 Inject the EmbedPagesService into your Module using DI instead. (Constructor / Public Property Injection).
