@@ -8,9 +8,9 @@ This is an addon for the Discord API Wrapper [Discord.Net-Labs](https://github.c
 Make sure to use the preview version of this package if you are planning to use the preview of Discord.Net.Labs.
 
 ## Features
- - [Creating dynamic embed pages](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs#embed-pages).
- - [Creating dynamic multi buttons](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs#multi-buttons).
- - [Multi buttons select](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs#multi-buttons-select).
+ - [Creating dynamic embed pages](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Embed-Pages).
+ - [Creating dynamic multi buttons](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Multi-Buttons).
+ - [Multi buttons select](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Multi-Buttons-Select).
    
 ## Usage
 To properly use the features this addon provides you need to add the `EmbedPagesService` or `MultiButtonsService` to your service provider depending on which part you want.
