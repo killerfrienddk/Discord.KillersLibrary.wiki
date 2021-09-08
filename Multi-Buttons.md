@@ -1,4 +1,3 @@
-## Multi Buttons
 ![Multi Buttons example](https://i.imgur.com/9tXMrmS.jpg)
 
 Inject the MultiButtonsService into your Module using DI instead. (Constructor / Public Property Injection).
