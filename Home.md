@@ -17,8 +17,8 @@ To properly use the features this addon provides you need to add the `EmbedPages
 
 ```cs
 var provider = new ServiceCollection()
-    .AddSingleton<EmbedPagesService>() // For embedding pages
-    .AddSingleton<MultiButtonsService>() // For multi buttons
+    .AddSingleton<EmbedPagesService>() // For embedding pages.
+    .AddSingleton<MultiButtonsService>() // For multi buttons.
     ....
 ```
 ### Dependency Injection in commands.
