@@ -30,7 +30,7 @@ public async Task ChooseChildNameRange(SocketMessageComponent interaction) {
     var builder = _multiButtonsService.CreateSelectForMultiButtons(interaction, multiButtons, selectForMultiButtonsStyles);
     builder.WithButton(_commonService.MakeGoBackButton());
 
-    await interaction.FollowupAsync(text: "Choose Person", component: builder.Build());
+    await interaction.FollowupAsync("Choose Person", component: builder.Build());
 }
 ```
 
@@ -61,6 +61,6 @@ public async Task ChooseChildNameRange(SocketMessageComponent interaction) {
     var builder = _multiButtonsService.CreateSelectForMultiButtons(interaction, multiButtons, selectForMultiButtonsStyles);
     builder.WithButton(_commonService.MakeGoBackButton());
 
-    await interaction.FollowupAsync(text: "Choose Person", component: builder.Build());
+    await interaction.FollowupAsync("Choose Person", component: builder.Build());
 }
 ```
