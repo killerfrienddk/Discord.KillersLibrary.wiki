@@ -1,6 +1,6 @@
 ![Multi Buttons example](https://i.imgur.com/9tXMrmS.jpg)
 
-Inject the MultiButtonsService into your Module using DI instead. (Constructor / Public Property Injection).
+[Inject](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki#usage) the MultiButtonsService into your Module using DI instead. (Constructor / Public Property Injection).
 
 ### Example: Creating Multi Buttons
 You can do as i have done for making buttons that splits up people in your server by 25 pr button.
