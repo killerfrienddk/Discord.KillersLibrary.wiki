@@ -16,7 +16,6 @@ public async Task CreateChooseChildButtons(SocketMessageComponent interaction) {
     foreach (RestGuildUser user in users) titles.Add(user.Nickname ?? user.Username);
 
     var builder = _multiButtonsService.CreateMultiButtons(titles, multiButtonsStyles);
-    builder.WithButton(_commonService.MakeGoBackButton());
 
     await interaction.FollowupAsync("Choose Person", component: builder.Build());
 }
@@ -41,7 +40,6 @@ public async Task CreateChooseChildButtons(SocketMessageComponent interaction) {
     };
 
     var builder = _multiButtonsService.CreateMultiButtons(titles, multiButtonsStyles);
-    builder.WithButton(_commonService.MakeGoBackButton());
 
     await interaction.FollowupAsync("Choose Person", component: builder.Build());
 }
