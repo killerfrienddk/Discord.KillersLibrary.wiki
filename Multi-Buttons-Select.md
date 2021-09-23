@@ -62,3 +62,10 @@ public async Task ChooseChildNameRange(SocketMessageComponent interaction) {
     await interaction.FollowupAsync("Choose Person", component: builder.Build());
 }
 ```
+
+### Example: Removing all multi buttons messages and the select message
+```cssharp
+public async Task OnSelectionChooseRange(SocketMessageComponent interaction) {
+    await _multiButtonsService.RemoveMultiButtonsAndSelectAsync(interaction);
+}
+```
