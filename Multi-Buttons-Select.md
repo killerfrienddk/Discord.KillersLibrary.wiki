@@ -64,7 +64,7 @@ public async Task ChooseChildNameRange(SocketMessageComponent interaction) {
 ```
 
 ### Example: Removing all multi buttons messages and the select message
-```cssharp
+```csharp
 public async Task OnSelectionChooseRange(SocketMessageComponent interaction) {
     await _multiButtonsService.RemoveMultiButtonsAndSelectAsync(interaction);
 }
