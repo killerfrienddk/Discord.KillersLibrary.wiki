@@ -13,11 +13,13 @@ Make sure to use the preview version of this package if you are planning to use 
  - [Creating dynamic embed pages](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Embed-Pages).
  - [Creating dynamic multi buttons](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Multi-Buttons).
  - [Multi buttons select](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Multi-Buttons-Select).
- - [Removing all multi buttons messages and the select message.](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Multi-Buttons-Select#example-removing-all-multi-buttons-messages-and-the-select-message) 
- - [There is some Methods that will return either a DiscordID From either slash or normal commands.](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Services/CommonService.cs)
- - [Same thing for GuildID](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Services/CommonService.cs)
- - [It does also contain FileUpload and SendMessages that both work with the slash and normal commands.](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Services/CommonService.cs)
- - [Discord.net Preconditions.](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Preconditions.cs)
+ - [Removing all multi buttons messages and the select message.](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Multi-Buttons-Select#example-removing-all-multi-buttons-messages-and-the-select-message).
+ - [There is some Methods that will return either a DiscordID From either slash or normal commands](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Services/CommonService.cs).
+ - [Same thing for GuildID](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Services/CommonService.cs).
+ - [It does also contain FileUpload and SendMessages that both work with the slash and normal commands](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Services/CommonService.cs).
+ - [Discord.net Preconditions](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Utilities/Preconditions.cs).
+ - [Markdown Utilities](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Utilities/MarkdownUtilities.cs).
+ - [String Utilities](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/blob/main/Killer/Utilities/StringUtilities.cs).
  - More is to be added in the future.
    
 ## Usage
