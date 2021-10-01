@@ -21,7 +21,8 @@ public async Task CreateChooseChildButtons(SocketMessageComponent interaction) {
 }
 ```
 
-After you use this you have to use the other part which is the selector: [Link to Multi Buttons Select](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Multi-Buttons-Select)
+After you use this you have to use the other part which is the selector: [Link to Multi Buttons Select](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Multi-Buttons-Select).
+
 
 ### Example: Changing Multi Buttons Customization
 None of the MultiButtonsStyles has to be set what you see is their default values. 
