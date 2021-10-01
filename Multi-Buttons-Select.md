@@ -27,7 +27,7 @@ public async Task ChooseChildNameRange(SocketMessageComponent interaction) {
         multiButtons.Add(multiButton);
     }
 
-    var builder = _multiButtonsService.CreateSelectForMultiButtons(interaction, multiButtons, selectForMultiButtonsStyles);
+    var builder = _multiButtonsService.CreateSelectForMultiButtons(interaction, multiButtons);
 
     await interaction.FollowupAsync("Choose Person", component: builder.Build());
 }
