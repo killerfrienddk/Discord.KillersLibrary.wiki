@@ -15,7 +15,7 @@ public async Task CreateChooseChildButtons(SocketMessageComponent interaction) {
     List<string> titles = new();
     foreach (RestGuildUser user in users) titles.Add(user.Nickname ?? user.Username);
 
-    var builder = _multiButtonsService.CreateMultiButtons(titles, multiButtonsStyles);
+    var builder = _multiButtonsService.CreateMultiButtons(titles);
 
     await interaction.FollowupAsync("Choose Person", component: builder.Build());
 }
