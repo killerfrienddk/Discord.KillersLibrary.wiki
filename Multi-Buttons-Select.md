@@ -1,6 +1,6 @@
 ![MultiButtons Select example](https://i.imgur.com/7MM1il5.jpg)
 
-[Inject](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki#dependency-injection-in-commands) the MultiButtonsService into your Module using DI instead. (Constructor / Public Property Injection).
+[Inject](https://github.com/killerfrienddk/Discord.KillersLibrary/wiki#dependency-injection-in-commands) the MultiButtonsService into your Module using DI instead. (Constructor / Public Property Injection).
 
 ### Example: Creating Multi Buttons Select
 In order to get a list of users you have to activate the "Privileged Gateway Intents" those being "PRESENCE INTENT" and "SERVER MEMBERS INTENT" they can be set [here](https://discord.com/developers/applications) by choosing your bot and going to the Bots tab. 
@@ -13,7 +13,7 @@ private async Task ButtonHandler(SocketMessageComponent interaction) {
 }
 ```
 You need to give it the full list and it will figure out the rest.
-Again you can use it as i have with users or your own list.
+Again you can use it as I have with users or your own list.
 ```cs
 public async Task ChooseChildNameRange(SocketMessageComponent interaction) {
     List<MultiButton> multiButtons = new();
