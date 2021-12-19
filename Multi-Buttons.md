@@ -1,9 +1,9 @@
 ![Multi Buttons example](https://i.imgur.com/9tXMrmS.jpg)
 
-[Inject](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki#dependency-injection-in-commands) the MultiButtonsService into your Module using DI instead. (Constructor / Public Property Injection).
+[Inject](https://github.com/killerfrienddk/Discord.KillersLibrary/wiki#dependency-injection-in-commands) the MultiButtonsService into your Module using DI instead. (Constructor / Public Property Injection).
 
 ### Example: Creating Multi Buttons
-You can do as i have done for making buttons that splits up people in your server by 25 pr button.
+You can do as I have done for making buttons that splits up people in your server by 25 pr. button.
 Or just a long list of strings.
 
 In order to get a list of users you have to activate the "Privileged Gateway Intents" those being "PRESENCE INTENT" and "SERVER MEMBERS INTENT" they can be set [here](https://discord.com/developers/applications) by choosing your bot and going to the Bots tab. 
@@ -21,7 +21,7 @@ public async Task CreateChooseChildButtons(SocketMessageComponent interaction) {
 }
 ```
 
-After you use this you have to use the other part which is the selector: [Link to Multi Buttons Select](https://github.com/killerfrienddk/Discord.KillersLibrary.Labs/wiki/Multi-Buttons-Select).
+After you use this you have to use the other part which is the selector: [Link to Multi Buttons Select](https://github.com/killerfrienddk/Discord.KillersLibrary/wiki/Multi-Buttons-Select).
 
 
 ### Example: Changing Multi Buttons Customization
